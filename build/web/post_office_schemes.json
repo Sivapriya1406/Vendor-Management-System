@@ -1,0 +1,98 @@
+{
+  "schemes": [
+    {
+      "id": 1,
+      "name": "Post Office Savings Account",
+      "description": {
+        "en": "A basic savings account offering stable interest rates and easy accessibility.",
+        "ta": "நிலையான வட்டி விகிதங்கள் மற்றும் எளிதாக அணுகக்கூடிய அடிப்படை சேமிப்பு கணக்கு.",
+        "hi": "स्थिर ब्याज दरों और आसान पहुंच के साथ एक बुनियादी बचत खाता।"
+      },
+      "interest_rate": "4%",
+      "eligibility": "Individuals, Minors with guardian"
+    },
+    {
+      "id": 2,
+      "name": "Recurring Deposit (RD)",
+      "description": {
+        "en": "A secure monthly deposit scheme with a fixed tenure and guaranteed returns.",
+        "ta": "நிச்சயமான திரும்புதலுடன் ஒரு நிலையான கால அளவுக்கு ஒரு பாதுகாப்பான மாதாந்திர டெபாசிட் திட்டம்.",
+        "hi": "एक निश्चित अवधि और गारंटीड रिटर्न के साथ एक सुरक्षित मासिक जमा योजना।"
+      },
+      "interest_rate": "5.8%",
+      "tenure": "5 years"
+    },
+    {
+      "id": 3,
+      "name": "Fixed Deposit (FD)",
+      "description": {
+        "en": "A time deposit scheme with different tenure options and competitive interest rates.",
+        "ta": "விவேகமான காலம் மற்றும் போட்டி வட்டி விகிதங்களுடன் நேரடி வைப்பு திட்டம்.",
+        "hi": "विभिन्न कार्यकाल विकल्पों और प्रतिस्पर्धी ब्याज दरों के साथ एक समय जमा योजना।"
+      },
+      "interest_rate": {
+        "1_year": "6.9%",
+        "2_years": "7.0%",
+        "5_years": "7.5%"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Public Provident Fund (PPF)",
+      "description": {
+        "en": "A long-term tax-free savings scheme with a tenure of 15 years.",
+        "ta": "15 வருட காலத்திற்கான நீண்டகால வரிவிலக்கு சேமிப்பு திட்டம்.",
+        "hi": "15 वर्षों की अवधि के साथ दीर्घकालिक कर-मुक्त बचत योजना।"
+      },
+      "interest_rate": "7.1%",
+      "tenure": "15 years",
+      "tax_benefit": "Yes (under Section 80C)"
+    },
+    {
+      "id": 5,
+      "name": "Senior Citizens Savings Scheme (SCSS)",
+      "description": {
+        "en": "A scheme designed for senior citizens offering a high-interest rate.",
+        "ta": "மூத்த குடிமக்களுக்கு உயர்ந்த வட்டி விகிதம் வழங்கும் ஒரு திட்டம்.",
+        "hi": "वरिष्ठ नागरिकों के लिए उच्च ब्याज दर की पेशकश करने वाली एक योजना।"
+      },
+      "interest_rate": "8.2%",
+      "eligibility": "Above 60 years"
+    },
+    {
+      "id": 6,
+      "name": "Sukanya Samriddhi Yojana (SSY)",
+      "description": {
+        "en": "A special savings scheme for the girl child with tax benefits.",
+        "ta": "பெண் குழந்தைகளுக்கான சிறப்பு சேமிப்பு திட்டம், வரிவிலக்குகளுடன்.",
+        "hi": "बालिकाओं के लिए विशेष बचत योजना, कर लाभों के साथ।"
+      },
+      "interest_rate": "8.0%",
+      "tenure": "21 years",
+      "tax_benefit": "Yes (under Section 80C)"
+    },
+    {
+      "id": 7,
+      "name": "National Savings Certificate (NSC)",
+      "description": {
+        "en": "A safe investment scheme with tax benefits and fixed returns.",
+        "ta": "நிச்சயமான திரும்புதல்களுடன் வரிவிலக்கு வழங்கும் பாதுகாப்பான முதலீட்டு திட்டம்.",
+        "hi": "निश्चित रिटर्न और कर लाभों के साथ एक सुरक्षित निवेश योजना।"
+      },
+      "interest_rate": "7.7%",
+      "tenure": "5 years",
+      "tax_benefit": "Yes (under Section 80C)"
+    },
+    {
+      "id": 8,
+      "name": "Kisan Vikas Patra (KVP)",
+      "description": {
+        "en": "A doubling investment scheme with guaranteed returns in a fixed tenure.",
+        "ta": "நிச்சயமான திரும்புதல்களுடன் ஒரு நிலையான காலத்திற்கான இரட்டிப்பு முதலீட்டு திட்டம்.",
+        "hi": "निश्चित अवधि में गारंटीकृत रिटर्न के साथ एक दोहरीकरण निवेश योजना।"
+      },
+      "interest_rate": "7.5%",
+      "maturity_period": "115 months"
+    }
+  ]
+}

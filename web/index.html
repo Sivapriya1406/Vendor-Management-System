@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Modern Postal Service</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background-color: #0073e6;
+      color: white;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 10px 15px;
+      background-color: #005bb5;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+
+    nav ul li a:hover {
+      background-color: #004080;
+    }
+
+    main {
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .hero-image {
+      max-width: 100%;
+      height: auto;
+      border-radius: 10px;
+      margin-bottom: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    main h2 {
+      font-size: 2.5rem;
+      color: #0073e6;
+    }
+
+    main p {
+      font-size: 1.2rem;
+      margin-top: 20px;
+      color: #555;
+    }
+
+    .btn-container {
+      margin-top: 30px;
+    }
+
+    .btn-container a {
+      text-decoration: none;
+      padding: 15px 25px;
+      margin: 10px;
+      font-size: 1rem;
+      color: white;
+      background-color: #0073e6;
+      border-radius: 5px;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .btn-container a:hover {
+      background-color: #005bb5;
+      transform: scale(1.05);
+    }
+
+    .chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #0073e6;
+      color: white;
+      border: none;
+      padding: 15px 20px;
+      border-radius: 50px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s ease, transform 0.2s ease;
+    }
+
+    .chatbot-btn:hover {
+      background-color: #005bb5;
+      transform: scale(1.1);
+    }
+
+    footer {
+      background-color: #004080;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      main h2 {
+        font-size: 2rem;
+      }
+
+      main p {
+        font-size: 1rem;
+      }
+
+      .btn-container a {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Modern Postal Service</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="login.jsp">Login</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.jsp">Contact Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Image -->
+    <img src="images\indexback.jpeg" alt="Modern Postal Banner" class="hero-image"/>
+
+    <h2>Welcome to Modern Postal Service</h2>
+    <p>Track your parcels, manage addresses, and update delivery statuses effortlessly.</p>
+    <div class="btn-container">
+      <a href="login.jsp">Login</a>
+      <a href="about.html">Learn More</a>
+      
+    </div>
+  </main>
+
+  <!-- Chatbot Button -->
+  <button class="chatbot-btn" onclick="window.open('http://127.0.0.1:5000', '_blank', 'width=500,height=600')">Chat with Us</button>
+
+  <footer>
+    <p>&copy; 2025 Modern Postal Service. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

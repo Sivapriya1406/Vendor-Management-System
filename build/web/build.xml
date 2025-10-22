@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project name="tracking" default="dist" basedir=".">
+
+    <!-- Set the path to the libraries -->
+    <path id="project.classpath">
+        <fileset dir="lib">
+            <include name="jakarta-imageio-3.0.0.jar"/>
+            <!-- Add other JARs as needed -->
+        </fileset>
+        <fileset dir="build/web/WEB-INF/lib">
+            <!-- Include any other dependencies located in your lib folder -->
+            <include name="*.jar"/>
+        </fileset>
+    </path>
+
+    <!-- Clean target to clean the project build -->
+    <target name="clean">
+        <delete dir="build"/>
+    </target>
+
+    <!-- Compile target -->
+    <target name="compile" depends="clean">
+        <!-- Compile the Java source files -->
+        <mkdir dir="build"/>
+        <mkdir dir="build/classes"/>
+        <javac srcdir="src" destdir="build/classes" classpathref="project.classpath" includeantruntime="false"/>
+    </target>
+
+    <!-- Target for generating the distribution -->
+    <target name="dist" depends="compile">
+        <!-- Create necessary directories -->
+        <mkdir dir="build/web/WEB-INF/classes"/>
+        <mkdir dir="build/web/WEB-INF/lib"/>
+        <mkdir dir="build/web/META-INF"/>
+        
+        <!-- Copy the compiled classes -->
+        <copy todir="build/web/WEB-INF/classes">
+            <fileset dir="build/classes"/>
+        </copy>
+        
+        <!-- Copy necessary libraries -->
+        <copy todir="build/web/WEB-INF/lib">
+            <fileset dir="lib"/>
+        </copy>
+
+        <!-- Copy the META-INF files (if any) -->
+        <copy todir="build/web/META-INF">
+            <fileset dir="src/META-INF"/>
+        </copy>
+        
+        <!-- Prepare the final deployment -->
+        <war destfile="build/dist/tracking.war" webxml="web/WEB-INF/web.xml">
+            <fileset dir="build/web"/>
+        </war>
+    </target>
+
+</project>

@@ -1,0 +1,96 @@
+{
+    "Post Office Savings Account": {
+        "interest_rate": "4.0% per annum",
+        "minimum_balance": "INR 500",
+        "withdrawal_limit": "Minimum INR 50",
+        "maximum_deposit": "No limit",
+        "eligibility": [
+            "Single adult",
+            "Joint account (2 adults)",
+            "Guardian for minor",
+            "Guardian for unsound mind",
+            "Minor above 10 years"
+        ],
+        "features": {
+            "conversion": "Single to joint conversion not allowed",
+            "nomination": "Mandatory at account opening",
+            "silent_account": "Inactive for 3 years = dormant",
+            "penalty": "Below INR 500 at year-end = INR 50 deduction"
+        }
+    },
+    "Recurring Deposit Account (RD)": {
+        "interest_rate": "6.7% per annum (quarterly compounded)",
+        "minimum_deposit": "INR 100 per month",
+        "maximum_deposit": "No limit",
+        "tenure": "5 years",
+        "loan_facility": "Available after 12 installments",
+        "premature_closure": "Allowed after 3 years",
+        "penalty": "Default fee of INR 1 per INR 100 deposit"
+    },
+    "Time Deposit (TD)": {
+        "interest_rates": {
+            "1 Year": "6.9% per annum",
+            "2 Years": "7.0% per annum",
+            "3 Years": "7.1% per annum",
+            "5 Years": "7.5% per annum"
+        },
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "No limit",
+        "maturity": "1, 2, 3, or 5 years",
+        "tax_benefit": "5-Year TD qualifies under Section 80C"
+    },
+    "Monthly Income Scheme (MIS)": {
+        "interest_rate": "7.4% per annum (monthly payouts)",
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "INR 9 lakh (single), INR 15 lakh (joint)",
+        "premature_closure": "Allowed after 1 year with penalty"
+    },
+    "Senior Citizens Savings Scheme (SCSS)": {
+        "interest_rate": "8.2% per annum (quarterly payouts)",
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "INR 30 lakh",
+        "tenure": "5 years (extendable by 3 years)",
+        "tax_benefit": "Qualifies under Section 80C"
+    },
+    "Public Provident Fund (PPF)": {
+        "interest_rate": "7.1% per annum (compounded yearly)",
+        "minimum_deposit": "INR 500 per year",
+        "maximum_deposit": "INR 1.5 lakh per year",
+        "tenure": "15 years (extendable by 5 years)",
+        "tax_benefit": "Fully exempt under Section 80C"
+    },
+    "Sukanya Samriddhi Account (SSA)": {
+        "interest_rate": "8.2% per annum (compounded yearly)",
+        "minimum_deposit": "INR 250 per year",
+        "maximum_deposit": "INR 1.5 lakh per year",
+        "tenure": "21 years",
+        "eligibility": "Only for girl children under 10 years",
+        "tax_benefit": "Fully exempt under Section 80C"
+    },
+    "National Savings Certificate (NSC)": {
+        "interest_rate": "7.7% per annum (compounded annually)",
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "No limit",
+        "tenure": "5 years",
+        "tax_benefit": "Qualifies under Section 80C"
+    },
+    "Kisan Vikas Patra (KVP)": {
+        "interest_rate": "7.5% per annum",
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "No limit",
+        "maturity": "Amount doubles in 115 months (9 years, 7 months)"
+    },
+    "Mahila Samman Savings Certificate": {
+        "interest_rate": "7.5% per annum (compounded quarterly)",
+        "minimum_deposit": "INR 1000",
+        "maximum_deposit": "INR 2 lakh",
+        "tenure": "2 years",
+        "premature_withdrawal": "Allowed after 6 months with penalty"
+    },
+    "PM CARES for Children Scheme": {
+        "interest_rate": "Monthly Income Scheme rate applicable",
+        "deposit": "Lump-sum contribution from PM CARES Fund",
+        "payout": "Monthly stipend until the child turns 23",
+        "maturity": "INR 10 lakh payout at 23 years"
+    }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parcel Tracking Map</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet-polylinedecorator/1.6.0/leaflet.polylineDecorator.min.js"></script>
+
+    <style>
+        #map { height: 500px; width: 100%; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h2>Parcel Tracking Map</h2>
+    <div id="map"></div>
+
+    <script>
+        // Get source & destination from URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const source = urlParams.get('source');
+        const destination = urlParams.get('destination');
+
+        // Initialize Map
+        const map = L.map('map').setView([20.5937, 78.9629], 5); // Default India view
+
+        // Load OpenStreetMap tiles
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '© OpenStreetMap contributors'
+        }).addTo(map);
+
+        // Convert location names to coordinates using OpenStreetMap API
+        async function getCoordinates(address) {
+            if (!address) return null;
+            const response = await fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${address}`);
+            const data = await response.json();
+            if (data.length > 0) {
+                return [parseFloat(data[0].lat), parseFloat(data[0].lon)]; // Return [latitude, longitude]
+            }
+            return null;
+        }
+
+        // Add Markers for Source & Destination with different colors
+        async function addMarkers() {
+            const sourceCoords = await getCoordinates(source);
+            const destinationCoords = await getCoordinates(destination);
+
+            // Scooter icon for current location
+            const scootyIcon = L.icon({
+                iconUrl: 'https://tse2.mm.bing.net/th?id=OIP.ec27yaUSVO_eKlyogBdNBQHaG4&pid=Api&P=0&h=180', // Scooter icon
+                iconSize: [40, 40], // Adjust the size
+                iconAnchor: [20, 20], // Center the icon
+                popupAnchor: [0, -20] 
+            });
+
+            if (sourceCoords) {
+                L.marker(sourceCoords, { icon: scootyIcon }) 
+                .addTo(map)
+                .bindPopup("<b>Current Location:</b> " + source, { autoClose: false }).openPopup();
+                map.setView(sourceCoords, 10);
+            }
+
+            if (destinationCoords) {
+                L.marker(destinationCoords, { icon: L.icon({ 
+                    iconUrl: 'https://maps.google.com/mapfiles/ms/icons/green-dot.png', 
+                    iconSize: [32, 32] }) 
+                }).addTo(map)
+                  .bindPopup("<b>Destination:</b> " + destination, { autoClose: false }).openPopup();
+            }
+
+            if (sourceCoords && destinationCoords) {
+                
+                const polyline = L.polyline([sourceCoords, destinationCoords], {
+                    color: '#FF5733', 
+                    weight: 3,
+                    dashArray: '10, 10' 
+                }).addTo(map);
+
+                map.fitBounds(polyline.getBounds());
+            }
+        }
+
+        addMarkers();
+    </script>
+</body>
+</html>
